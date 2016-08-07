@@ -31,6 +31,10 @@ $ virtualenv .
 $ source bin/activate  
 $ pip install -r requirements.txt
 ```
+#### Example Installation for Ubuntu
+(change dev to master for the lastest master version)
+http://pastebin.com/pzPjXT65
+
 
 ### Installation Mac
 (change master to dev for the latest version)
