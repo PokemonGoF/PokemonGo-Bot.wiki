@@ -13,6 +13,14 @@
 - Windows: Download protobuf 3.0: [here](https://github.com/google/protobuf/releases/download/v3.0.0-beta-4/protoc-3.0.0-beta-4-win32.zip) and unzip `bin/protoc.exe` into a folder in your PATH.
 - Linux: `apt-get install python-protobuf`
 
+### Get encrypt.so (Windows part writing need fine tune)
+We don't have the copyright of encrypt.so, please grab from internet and build your self.Take the risk as your own.
+Example build sequence:
+Create a new separate folder some here
+
+wget http://pgoapi.com/pgoencrypt.tar.gz && tar -xf pgoencrypt.tar.gz && cd pgoencrypt/src/ && make
+Then copy libencrypt.so to the gofbot folder and rename to encrypt.so
+
 ### Note on branch
 Please keep in mind that master is not always up-to-date whereas 'dev' is. In the installation note below change `master` to `dev` if you want to get and use the latest version.
 
