@@ -41,6 +41,7 @@ $ pip install -r requirements.txt
 ```
 #### Example Installation for Ubuntu
 (change dev to master for the lastest master version)
+
 http://pastebin.com/pzPjXT65
 
 
