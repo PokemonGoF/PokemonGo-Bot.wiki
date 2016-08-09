@@ -220,16 +220,20 @@ Sample usages:
 - `""` -> `Mankey`
 ![sample](https://cloud.githubusercontent.com/assets/8896778/17285954/0fa44a88-577b-11e6-8204-b1302f4294bd.png)
 
-## MoveToLocation Task
+## Sniping _(MoveToLocation)_ 
 ### Description
 This task will fetch current pokemon spawns from /raw_data of an PokemonGo-Map instance. For information on how to properly setup PokemonGo-Map have a look at the Github page of the project [here](https://github.com/AHAAAAAAA/PokemonGo-Map/). There is an example config in `config/config.json.map.example`
 
-### Configs
+### Options
+* Mode - 
+#### Example
+```
+```
 #### address
 address of the webserver of PokemonGo-Map
 
 to test if this is correct copy&paste it into your browser and see if the map loads
-#### Aode
+#### Mode
 * **distance:** will move to the nearest pokemon
 * **priority:** will move to the pokemon with the highest priority assigned (tie breaking by distance)
 
