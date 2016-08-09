@@ -1,5 +1,23 @@
 PokemonGo bot is a project created by the PokemonGoF team. The project is currently setup in two main branches: Dev and Master. Our goal is to make the best bot in existence! However, this bot takes a strong stance against automating gym battles. Botting gyms will have a negative effect on most players and thus the game as a whole. So together lets make the best bot possible and keep this game fun for everyone!
 
+## Features
+- [x] GPS Location configuration
+- [x] Search Pokestops
+- [x] Catch Pokemon
+- [x] Determine which pokeball to use (uses Razz Berry if the catch percentage is low!)
+- [x] Exchange Pokemon as per configuration
+- [x] Evolve Pokemon as per configuration
+- [x] Auto switch mode (Inventory Checks - switches between catch/farming items)
+- [x] Limit the step to farm specific area for pokestops
+- [x] Rudimentary IV Functionality filter
+- [x] Ignore certain pokemon filter
+- [x] Adjust delay between Pokemon capture & Transfer as per configuration
+- [ ] Standalone Desktop Application
+- [x] Hatch eggs
+- [x] Incubate eggs
+- [ ] Use candy
+- [ ] Inventory cleaner
+
 ### Getting Started
 All information on [Getting Started](https://github.com/PokemonGoF/PokemonGo-Bot/wiki/Getting-Started) is available in the [Wiki](https://github.com/PokemonGoF/PokemonGo-Bot/wiki/)!
 - __Installation__
