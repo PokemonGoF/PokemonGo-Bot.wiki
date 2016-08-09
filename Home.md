@@ -1,6 +1,6 @@
-# Description
+### Description
 PokemonGo bot is a project created by the PokemonGoF team. The project is currently setup in two main branches. dev and master.
-# About
+### About
 All information on [Getting Started](https://github.com/PokemonGoF/PokemonGo-Bot/wiki/Getting-Started) is available in the [Wiki](https://github.com/PokemonGoF/PokemonGo-Bot/wiki/)!
 - __Installation__
   - [Requirements] (https://github.com/PokemonGoF/PokemonGo-Bot/wiki/Installation#requirements-click-each-one-for-install-guide)
