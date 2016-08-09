@@ -25,7 +25,7 @@ The behaviors of the bot are configured via the `tasks` key in the `config.json`
 ### Task Options:
 * CatchLuredPokemon
 * CatchVisiblePokemon
-* EvolveAll
+* EvolvePokemon
   * `evolve_all`: Default `NONE` | Set to `"all"` to evolve Pokémon if possible when the bot starts. Can also be set to individual Pokémon as well as multiple separated by a comma. e.g "Pidgey,Rattata,Weedle,Zubat" 
   * `evolve_speed`: Default `20`
   * `use_lucky_egg`: Default: `False`
