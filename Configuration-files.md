@@ -222,11 +222,7 @@ Sample usages:
 
 ## MoveToLocation Task
 ### Description
-This task will fetch current pokemon spawns from /raw_data of an PokemonGo-Map instance.
-
-For information on how to properly setup PokemonGo-Map have a look at the Github page of the project [here](https://github.com/AHAAAAAAA/PokemonGo-Map/).
-
-There is an example config in `config/config.json.map.example`
+This task will fetch current pokemon spawns from /raw_data of an PokemonGo-Map instance. For information on how to properly setup PokemonGo-Map have a look at the Github page of the project [here](https://github.com/AHAAAAAAA/PokemonGo-Map/). There is an example config in `config/config.json.map.example`
 
 ### Configs
 #### address
