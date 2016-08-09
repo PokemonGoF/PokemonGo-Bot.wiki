@@ -239,3 +239,33 @@ This task will fetch current pokemon spawns from /raw_data of an PokemonGo-Map i
 * `catch` - A dictionary of pokemon to catch with an assigned priority (higher => better)
 * `snipe_high_prio_only` - Whether to snipe pokemon above a certain threshold.
 * `snipe_high_prio_threshold` - The threshold number corresponding with the `catch` dictionary. Any pokemon above this threshold will be caught. Other will be igonored.
+
+#### Example
+```
+{
+  "type": "MoveToMapPokemon",
+  "config": {
+    "address": "http://localhost:5000",
+    "max_distance": 500,
+    "min_time": 60,
+    "min_ball": 50,
+    "prioritize_vips": true,
+    "snipe": true,
+    "snipe_high_prio_only": true,
+    "snipe_high_prio_threshold": 400,
+    "update_map": true,
+    "mode": "priority",
+    "catch": {
+      "Aerodactyl": 1000,
+      "Ditto": 900,
+      "Golem": 800,
+      "Arcanine": 700,
+      "Ivysaur": 600,
+      "Omastar": 500,
+      "Charmander": 400,
+      "Omanyte": 150,
+      "Caterpie": 10,
+    }
+  }
+}
+```
