@@ -243,29 +243,29 @@ This task will fetch current pokemon spawns from /raw_data of an PokemonGo-Map i
 #### Example
 ```
 {
-  "type": "MoveToMapPokemon",
-  "config": {
-    "address": "http://localhost:5000",
-    "max_distance": 500,
-    "min_time": 60,
-    "min_ball": 50,
-    "prioritize_vips": true,
-    "snipe": true,
-    "snipe_high_prio_only": true,
-    "snipe_high_prio_threshold": 400,
-    "update_map": true,
-    "mode": "priority",
-    "catch": {
-      "Aerodactyl": 1000,
-      "Ditto": 900,
-      "Golem": 800,
-      "Arcanine": 700,
-      "Ivysaur": 600,
-      "Omastar": 500,
-      "Charmander": 400,
-      "Omanyte": 150,
-      "Caterpie": 10,
+  \\...
+  {
+    "type": "MoveToMapPokemon",
+    "config": {
+      "address": "http://localhost:5000",
+      "max_distance": 500,
+      "min_time": 60,
+      "min_ball": 50,
+      "prioritize_vips": true,
+      "snipe": true,
+      "snipe_high_prio_only": true,
+      "snipe_high_prio_threshold": 400,
+      "update_map": true,
+      "mode": "priority",
+      "catch": {
+        "Aerodactyl": 1000,
+        "Ditto": 900,
+        "Omastar": 500,
+        "Omanyte": 150,
+        "Caterpie": 10,
+      }
     }
   }
+  \\...
 }
 ```
