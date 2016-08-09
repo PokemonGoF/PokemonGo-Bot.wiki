@@ -12,4 +12,4 @@ All information on [Getting Started](https://github.com/PokemonGoF/PokemonGo-Bot
 - [Docker Usage](https://github.com/PokemonGoF/PokemonGo-Bot/wiki/FAQ#how-to-run-with-docker)
 - [FAQ](https://github.com/PokemonGoF/PokemonGo-Bot/wiki/FAQ)
 
-To ensure that all updates are documented - [@eggins](https://github.com/eggins) will keep the Wiki updated with the latest information on installing, updating and configuring the bot.
+To ensure that all updates are documented - [@eggins](https://github.com/eggins)and [@projectbarks](https://github.com/ProjectBarks) will keep the Wiki updated with the latest information on installing, updating and configuring the bot.
