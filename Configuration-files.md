@@ -243,7 +243,7 @@ This task will fetch current pokemon spawns from /raw_data of an PokemonGo-Map i
 #### Example
 ```
 {
-  \\...
+  \\ ...
   {
     "type": "MoveToMapPokemon",
     "config": {
@@ -266,6 +266,6 @@ This task will fetch current pokemon spawns from /raw_data of an PokemonGo-Map i
       }
     }
   }
-  \\...
+  \\ ...
 }
 ```
