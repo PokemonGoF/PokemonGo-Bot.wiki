@@ -13,6 +13,6 @@ All information on [Getting Started](https://github.com/PokemonGoF/PokemonGo-Bot
 - [Configuration Files](https://github.com/PokemonGoF/PokemonGo-Bot/blob/dev/docs/configuration_files.md)
 - [Front end web module - Google Maps API] (https://github.com/PokemonGoF/PokemonGo-Bot/wiki/Google-Maps-API-(web-page))
 - [Docker Usage](https://github.com/PokemonGoF/PokemonGo-Bot/wiki/FAQ#how-to-run-with-docker)
-- [FAQ](https://github.com/PokemonGoF/PokemonGo-Bot/wiki/FAQ)
+- [FAQ](https://github.com/PokemonGoF/PokemonGo-Bot/blob/dev/docs/faq.md)
 
 To ensure that all updates are documented - [@eggins](https://github.com/eggins) and [@projectbarks](https://github.com/ProjectBarks) will keep the Wiki updated with the latest information on installing, updating and configuring the bot.
