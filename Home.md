@@ -11,7 +11,7 @@ All information on [Getting Started](https://github.com/PokemonGoF/PokemonGo-Bot
 - [Develop PokemonGo-Bot](https://github.com/PokemonGoF/PokemonGo-Bot/blob/dev/docs/develop.md)
 - [Plugins](https://github.com/PokemonGoF/PokemonGo-Bot/blob/dev/docs/plugins.md)
 - [Configuration Files](https://github.com/PokemonGoF/PokemonGo-Bot/blob/dev/docs/configuration_files.md)
-- [Front end web module - Google Maps API] (https://github.com/PokemonGoF/PokemonGo-Bot/wiki/Google-Maps-API-(web-page))
+- [Front end web module - Google Maps API] (https://github.com/PokemonGoF/PokemonGo-Bot/blob/dev/docs/google_map.md)
 - [Docker Usage](https://github.com/PokemonGoF/PokemonGo-Bot/wiki/FAQ#how-to-run-with-docker)
 - [FAQ](https://github.com/PokemonGoF/PokemonGo-Bot/blob/dev/docs/faq.md)
 
