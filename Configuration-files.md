@@ -1,1 +1,0 @@
-[Configuration Files](https://github.com/PokemonGoF/PokemonGo-Bot/blob/dev/docs/configuration_files.md)
